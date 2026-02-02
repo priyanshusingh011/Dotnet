@@ -1,0 +1,7 @@
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\WebApplication1.exe
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\appsettings.json
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\WebApplication1.dll
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\WebApplication1.deps.json
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\WebApplication1.runtimeconfig.json
+C:\Users\ASUS\source\repos\WebApplication1\bin\Release\net10.0\publish\WebApplication1.pdb
